@@ -1,0 +1,5 @@
+node_modules/
+dist/
+actions_log.jsonl
+.env
+
