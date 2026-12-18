@@ -1,9 +1,7 @@
 import type { ErrorCode } from "./types.js";
 
-/**
- * Domain error carrying one of the four protocol ErrorCodes.
- * Caught centrally by the tool dispatcher to produce { ok: false, error: { code, message } }.
- */
+// Domain error carrying one of the four protocol ErrorCodes.
+// Caught centrally by the tool dispatcher to produce { ok: false, error: { code, message } }.
 export class ToolError extends Error {
   public readonly code: ErrorCode;
 
